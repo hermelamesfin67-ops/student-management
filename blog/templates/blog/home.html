@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>student List</h1>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Math</th>
+        <th>physics</th>
+        <th>English</th>
+        <th>biology</th>
+      </tr>
+      {% for student in students %}
+      <tr>
+        <td>{{student.name}}</td>
+        <td>{{student.math}}</td>
+        <td>{{student.physics}}</td>
+        <td>{{student.english}}</td>
+        <td>{{student.biology}}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </body>
+</html>
